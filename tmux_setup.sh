@@ -16,6 +16,14 @@ set-option -sa terminal-features ',tmux-256color:RGB'
 set -g mouse on
 set -g default-terminal "tmux-256color"
 
+set -ogq @catppuccin_window_left_separator " "
+set -ogq @catppuccin_window_right_separator " "
+set -ogq @catppuccin_window_number_position "right"
+set -ogq @catppuccin_window_middle_separator "  "
+set -ogq @catppuccin_window_default_text "#W"
+set -ogq @catppuccin_window_current_text "#W"
+set -ogq @catppuccin_window_text "#W"
+
 # Configure the catppuccin plugin
 set -g @catppuccin_flavor "mocha" # latte, frappe, macchiato, or mocha
 set -g @catppuccin_window_status_style "rounded" # basic, rounded, slanted, custom, or none
